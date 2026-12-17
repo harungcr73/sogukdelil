@@ -1,38 +1,460 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Soğuk Delil Destek</title>
-<style>
-:root { --bg: #0b0c0e; --fg: #ece6d8; --mute: #a9b2b4; --accent: #ff6b6b; }
-body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
-main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
-h1 { font-family: Georgia, serif; font-size: 30px; margin: 0 0 4px; }
-h2 { font-size: 19px; margin: 32px 0 8px; color: var(--accent); }
-.mute { color: var(--mute); font-size: 14px; }
-a { color: var(--accent); }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soğuk Delil: Gece Frekansı | Gerilimli dedektif oyunu, iPhone ve Android</title>
+<meta name="description" content="Her gece 23.17'de radyodan bir katil sana sesleniyor. Fenerle olay yerini ara, delilleri kırmızı iple bağla, kararını ver. 60 dosya, 2 sezon, 12 dil. App Store ve Google Play'de ücretsiz.">
+<meta name="theme-color" content="#08090b">
+<link rel="canonical" href="https://harungcr73.github.io/sogukdelil/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Soğuk Delil">
+<meta property="og:title" content="Soğuk Delil: Gece Frekansı">
+<meta property="og:description" content="Her gece 23.17'de radyodan bir katil sana sesleniyor. 60 dosya, 2 sezon, tek bir dedektif: sen.">
+<meta property="og:image" content="https://harungcr73.github.io/sogukdelil/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://harungcr73.github.io/sogukdelil/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6837851550">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/loc/06@2x.webp">
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Soğuk Delil: Gece Frekansı","alternateName":"Cold Evidence: Night Frequency","description":"Her gece 23.17'de radyodan bir katil sana sesleniyor. 60 dosya, 2 sezon, 12 dil.","genre":["Detective","Mystery","Puzzle"],"gamePlatform":["iOS","Android"],"operatingSystem":"iOS, Android","applicationCategory":"Game","contentRating":"12+","inLanguage":["tr","en","de","zh","hi","es","ar","fr","bn","pt","ru","id"],"image":"https://harungcr73.github.io/sogukdelil/assets/img/og.jpg","url":"https://harungcr73.github.io/sogukdelil/","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"author":{"@type":"Organization","name":"CyberWeb Studio"},"sameAs":["https://apps.apple.com/app/id6837851550","https://play.google.com/store/apps/details?id=com.cyberwebstudio.sogukdelil"]}
+</script>
 </head>
-<body>
-<main>
-<h1>Soğuk Delil · Cold Evidence · Kalte Spur</h1>
-<p class="mute">CyberWeb Studio</p>
+<body class="locked">
 
-<h2>Destek</h2>
-<p>Bir hata mı buldun, takıldığın bir dosya mı var? Bize yaz: <a href="mailto:harunge53@gmail.com">harunge53@gmail.com</a>. Mesajına cihaz modelini ve dosya numarasını eklersen daha hızlı yardımcı olabiliriz.</p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="apple" viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5Z"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Zm11.3 11.3 2.6 2.6-11.7 6.7 9.1-9.3Zm3.8-3.8 3 1.7c.8.5.8 1.5 0 2l-3 1.7-2.8-2.7 2.8-2.7ZM5.8 1.6l11.7 6.7-2.6 2.6-9.1-9.3Z"/></symbol>
+    <symbol id="snd-on" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></symbol>
+    <symbol id="snd-off" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="m17 9 5 6m0-6-5 6"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="ant" viewBox="0 0 40 40"><g fill="none" stroke="#ff5c5c" stroke-width="2" stroke-linecap="round"><path d="M20 22v14M14 36h12"/><circle cx="20" cy="18" r="3" fill="#ff5c5c"/><path d="M13 11a10 10 0 0 0 0 14M27 11a10 10 0 0 1 0 14" opacity=".8"/><path d="M8 6a17 17 0 0 0 0 24M32 6a17 17 0 0 1 0 24" opacity=".45"/></g></symbol>
+  </defs>
+</svg>
 
-<h2>Support</h2>
-<p>Found a bug or stuck on a case? Email us at <a href="mailto:harunge53@gmail.com">harunge53@gmail.com</a>. Including your device model and the case number helps us answer faster.</p>
+<!-- açılış -->
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <button class="chip lang-sw gate-lang" type="button" data-lang-toggle aria-label="Dil / Language"><b>TR</b>/EN</button>
+  <div class="gate-inner">
+    <h1 class="sr" id="gate-title">Soğuk Delil: Gece Frekansı</h1>
+    <div class="gate-clock glitch" id="gate-clock" aria-hidden="true">23.17</div>
+    <p class="gate-sub" data-en="Unknown transmitter · 23.17 MHz">Bilinmeyen verici · 23.17 MHz</p>
+    <div class="gate-log" id="gate-log" aria-live="polite"></div>
+    <div class="gate-choice" id="gate-choice">
+      <button class="btn" type="button" data-sound="1" data-en="Enter with sound">Sesli gir</button>
+      <button class="btn ghost" type="button" data-sound="0" data-en="Enter silently">Sessiz gir</button>
+    </div>
+    <p class="gate-note" data-en="The game's own sounds: radio static, typewriter, heartbeat. Headphones recommended.">Oyunun kendi sesleri: radyo cızırtısı, daktilo, kalp atışı. Kulaklık önerilir.</p>
+  </div>
+</div>
 
-<h2>Sık sorulanlar / FAQ</h2>
-<ul>
-<li><b>İlerlemem nerede? / Where is my progress?</b> Yalnızca cihazında saklanır. Oyunu silersen ilerleme de silinir. / Stored only on your device; deleting the game deletes it.</li>
-<li><b>Dili nasıl değiştiririm? / How do I change the language?</b> Ayarlar › Dil ya da ana menüdeki bayrak. / Settings › Language, or the flag on the main menu.</li>
-<li><b>Reklam tercihleri / Ad preferences:</b> Ayarlar › Gizlilik ve reklam tercihleri. / Settings › Privacy and ad preferences.</li>
-</ul>
+<div class="grain" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="pulse" aria-hidden="true"></div>
+<div class="scan" aria-hidden="true"></div>
+<div class="whisperbox" id="whisper" aria-hidden="true"></div>
+<div class="reticle" id="reticle" aria-hidden="true"></div>
 
-<p><a href="privacy.html">Gizlilik Politikası · Privacy Policy · Datenschutz</a></p>
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><img src="assets/img/icon.webp" alt="" width="34" height="34"><span>SOĞUK DELİL<i>.</i></span></a>
+  <nav class="nav-links" id="nav-links" aria-label="Bölümler">
+    <a href="#frekans" data-en="Frequency">Frekans</a>
+    <a href="#dosya" data-en="Case 01">Dosya 01</a>
+    <a href="#nasil" data-en="How to play">Nasıl oynanır</a>
+    <a href="#fragman" data-en="Trailer">Fragman</a>
+    <a href="#bolumler" data-en="Chapters">Bölümler</a>
+    <a href="#mekanlar" data-en="Locations">Mekânlar</a>
+    <a href="#indir" data-en="Download">İndir</a>
+  </nav>
+  <div class="nav-tools">
+    <button class="chip lang-sw" type="button" data-lang-toggle aria-label="Dil / Language"><b>TR</b>/EN</button>
+    <button class="chip" type="button" id="snd" aria-pressed="false" aria-label="Ses"><svg aria-hidden="true"><use href="#snd-off"/></svg><span data-en="SOUND">SES</span></button>
+    <button class="chip menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menü"><svg aria-hidden="true"><use href="#menu"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-writing" id="hero-writing" aria-hidden="true"></div>
+  <div class="hero-dark" id="hero-dark" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="kicker"><span class="dot"></span><span data-en="Live · Unknown transmitter">Canlı · Bilinmeyen verici</span></p>
+    <h2 class="hero-title glitch" id="hero-title" data-text="SOĞUK&#10;DELİL"><span class="l1" data-en="COLD">SOĞUK</span> <span class="l2" data-en="EVIDENCE">DELİL</span></h2>
+    <p class="hero-sub" data-en="23.17 — Night Frequency">23.17 — Gece Frekansı</p>
+    <p class="hero-tag" data-en="Every night at 23.17, a serial killer speaks to you over the radio. Only you can hear him. And only you can stop him.">Her gece saat 23.17'de bir seri katil radyodan sana sesleniyor. Onu yalnızca sen duyuyorsun. Onu yalnızca sen durdurabilirsin.</p>
+    <div class="countdown" id="countdown" aria-live="off">
+      <svg class="ant" aria-hidden="true"><use href="#ant"/></svg>
+      <div><small id="cd-label" data-en="Next broadcast in">Sıradaki yayına</small><b id="cd-time">--:--:--</b></div>
+    </div>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/id6837851550" rel="noopener" data-store="ios">
+        <svg aria-hidden="true"><use href="#apple"/></svg><span><small data-en="Download on the">App Store'dan</small><b data-en="App Store">İndir</b></span>
+      </a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.cyberwebstudio.sogukdelil" rel="noopener" data-store="android">
+        <svg aria-hidden="true"><use href="#play"/></svg><span><small data-en="Get it on">Hemen al</small><b>Google Play</b></span>
+      </a>
+    </div>
+    <div class="hero-meta">
+      <span data-en="Free">Ücretsiz</span><span data-en="60 cases · 2 seasons">60 dosya · 2 sezon</span><span data-en="Plays offline">Çevrimdışı oynanır</span><span data-en="12 languages">12 dil</span>
+    </div>
+  </div>
+  <div class="hero-hint" aria-hidden="true"><span data-en="Move the flashlight">Feneri gezdir</span><i></i></div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+<!-- HİKÂYE -->
+<section class="story" aria-label="Hikâye">
+  <div class="wrap story-grid">
+    <div class="story-lines" id="story-lines">
+      <p data-en="Good night to everyone listening on this frequency.">Bu frekansı dinleyen herkese iyi geceler.</p>
+      <p data-en="Thirteen years ago, a warning was cut off the air in this city. That night, nobody listened.">On üç yıl önce bu şehirde bir uyarı yayından kesildi. O gece kimse dinlemedi.</p>
+      <p data-en="Now everyone will listen. Every night, at 23.17.">Şimdi herkes dinleyecek. Her gece, saat 23.17'de.</p>
+      <p data-en="And you, detective… you'll have a seat in the front row.">Ve sen, dedektif… sen en ön sırada oturacaksın.</p>
+    </div>
+    <figure class="story-photo reveal">
+      <span class="tape" aria-hidden="true"></span>
+      <span class="rec" data-en="REC · STUDIO 3">REC · STÜDYO 3</span>
+      <img src="assets/img/loc/06@2x.webp" alt="Karanlık bir radyo stüdyosunda mikrofon ve makaralı teyp" data-en-alt="A microphone and a reel-to-reel tape deck in a dark radio studio" width="830" height="818" loading="lazy">
+      <figcaption data-en="Exhibit 0 · Where the voice comes from">Delil 0 · Sesin geldiği yer</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- RADYO -->
+<section class="sec radio-sec" id="frekans" aria-labelledby="radio-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker" data-en="01 · Tune in">01 · Frekansı ara</p>
+      <h2 id="radio-title"><span data-en="Turn the dial.">Kadranı çevir.</span> <em data-en="He's on air.">O yayında.</em></h2>
+      <p class="lead" data-en="Nine broadcasts are hidden on this dial. Drag the dial or turn the knob; the static clears when you hit a station. Start at 23.17.">Bu kadranda dokuz yayın saklı. Kadranı sürükle ya da düğmeyi çevir; bir istasyona denk gelince cızırtı kesilir. 23.17'den başla.</p>
+    </div>
+    <div class="radio reveal d1">
+      <div class="set">
+        <div class="set-top">
+          <span class="set-brand">Gece · Model 23</span>
+          <div class="lcd" id="lcd"><small data-en="FREQUENCY · MHz">FREKANS · MHz</small><b id="lcd-num">12.00</b></div>
+        </div>
+        <div class="speaker"><canvas id="spk" aria-hidden="true"></canvas></div>
+        <div class="dial" id="dial" role="slider" tabindex="0" aria-label="Radyo frekansı" data-en-aria="Radio frequency" aria-valuemin="0" aria-valuemax="24" aria-valuenow="12" aria-valuetext="12.00 MHz">
+          <div class="dial-scale" id="dial-scale"></div>
+          <div class="needle" id="needle"></div>
+        </div>
+        <div class="set-controls">
+          <div class="knob" id="knob" aria-hidden="true"></div>
+          <div class="meter"><small data-en="SIGNAL">SİNYAL</small><div class="meter-bar"><i id="meter"></i></div></div>
+          <button class="btn ghost sm" type="button" id="scan" data-en="Scan ▸">Tara ▸</button>
+        </div>
+        <p class="found-count"><span data-en="Broadcasts found:">Bulunan yayın:</span> <b id="found">0</b> / 9</p>
+      </div>
+      <div class="tx" id="tx" aria-live="polite">
+        <div class="tx-head"><span id="tx-freq">-- MHz</span><span class="live" data-en="LIVE">CANLI YAYIN</span></div>
+        <canvas class="tx-wave" id="tx-wave" aria-hidden="true"></canvas>
+        <div class="tx-who" data-en="UNKNOWN TRANSMITTER">BİLİNMEYEN VERİCİ</div>
+        <div class="tx-body" id="tx-body"><span class="tx-idle" data-en="… static …">… cızırtı …</span></div>
+        <p class="tx-hint" data-en="Tip: Type 2317 anywhere on the page.">İpucu: Sayfanın herhangi bir yerinde 2317 yaz.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOSYA 01 -->
+<section class="sec case-sec" id="dosya" aria-labelledby="case-title">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="kicker" style="justify-content:center" data-en="02 · Play it here">02 · Burada oyna</p>
+      <h2 id="case-title"><span data-en="Case 01:">Dosya 01:</span> <em data-en="Last Ring">Son Zil</em></h2>
+      <p class="lead" data-en="The real first case from the game, in your browser. Flashlight, red thread, verdict. The clock is running.">Oyundaki gerçek ilk dosya, tarayıcında. Fener, kırmızı ip, karar. Süre işliyor.</p>
+    </div>
+
+    <div class="case reveal d1" id="case">
+      <div class="case-hud">
+        <div class="case-id"><span data-en="CASE 01 / 60 · SERIAL FILE">DOSYA 01 / 60 · SERİ DOSYA</span><b id="case-name">Son Zil</b></div>
+        <div class="timer" id="timer"><small data-en="TIME">SÜRE</small><span id="timer-v">02:20</span></div>
+        <div class="trust"><small data-en="TRUST">GÜVEN</small><b id="trust">◆◆◆</b></div>
+      </div>
+      <div class="case-stage" id="stage">
+
+        <div class="stage st-intro on" data-stage="intro">
+          <div class="seal" data-en="CONFIDENTIAL">GİZLİ</div>
+          <h3 data-en="A file has landed on your desk.">Masana bir dosya bırakıldı.</h3>
+          <p data-en="A resident was found dead in a stairwell. The building manager has an alibi. Break it before the file goes cold.">Bir apartman sakini merdiven boşluğunda ölü bulundu. Yöneticinin bir alibisi var. Dosya soğumadan onu çürüt.</p>
+          <div class="rules"><span data-en="140 seconds">140 saniye</span><span data-en="3 trust">3 güven hakkı</span><span data-en="False lead −4 s">Boş iz −4 sn</span><span data-en="Mistake −8 s">Hata −8 sn</span></div>
+          <button class="btn" type="button" id="case-start" data-en="Open the file ▸">Dosyayı aç ▸</button>
+        </div>
+
+        <div class="stage st-tx" data-stage="tx">
+          <div class="tx-head"><span>23.17 MHz</span><span class="live" style="display:flex" data-en="LIVE">CANLI YAYIN</span></div>
+          <canvas id="case-wave" aria-hidden="true"></canvas>
+          <div class="tx-who" data-en="UNKNOWN TRANSMITTER">BİLİNMEYEN VERİCİ</div>
+          <div class="tx-body" id="case-tx"></div>
+          <div style="margin-top:22px"><button class="btn" type="button" id="tx-close" data-en="Switch off the radio">Telsizi kapat</button></div>
+        </div>
+
+        <div class="stage" data-stage="brief">
+          <div class="brief">
+            <div class="brief-photo"><img src="assets/img/loc/01@2x.webp" alt="Gece, yağmurda bir apartman girişi ve merdivenler" data-en-alt="An apartment entrance and staircase at night in the rain" width="830" height="818" loading="lazy"></div>
+            <div>
+              <h3 id="brief-title">Son Zil</h3>
+              <p class="open" id="brief-open"></p>
+              <div class="q"><small data-en="QUESTION">SORU</small><b id="brief-q"></b></div>
+              <p class="diff"><span data-en="CHAPTER 1 · First Ring">BÖLÜM 1 · İlk Zil</span> &nbsp; <span data-en="DIFFICULTY">ZORLUK</span> <b>▮▯▯▯▯▯▯▯▯▯</b></p>
+              <button class="btn" type="button" id="go-scene" data-en="Enter the crime scene ▸">Olay yerine gir ▸</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stage" data-stage="search">
+          <div class="search-wrap">
+            <div>
+              <div class="scene" id="scene">
+                <img src="assets/img/loc/01@2x.webp" alt="" width="830" height="818">
+                <div class="scene-dark"></div>
+                <div class="frame"></div>
+                <div class="torch" id="torch"></div>
+              </div>
+              <p class="search-help" data-en="Move the flashlight and tap the glints. Three are real evidence, one is a false lead and costs you time.">Feneri gezdir ve parıltılara dokun. Üçü gerçek delil, biri boş iz ve süre kaybettirir.</p>
+            </div>
+            <div class="slots" id="slots">
+              <small data-en="EVIDENCE 0 / 3" id="slot-h">DELİLLER 0 / 3</small>
+              <div class="slot">[ ]</div><div class="slot">[ ]</div><div class="slot">[ ]</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stage" data-stage="board">
+          <div class="board" id="board">
+            <p class="board-q" id="board-q"></p>
+            <p class="board-help" id="board-help" data-en="Tie the two pieces of evidence that answer the question together with red thread: tap one card, then the other.">Soruyu birlikte yanıtlayan iki delili kırmızı iple bağla: bir karta, sonra diğerine dokun.</p>
+            <div class="cards" id="cards"></div>
+            <svg class="strings" id="strings" aria-hidden="true"></svg>
+          </div>
+          <div class="decision" id="decision">
+            <small data-en="VERDICT">KARAR</small>
+            <div id="choices"></div>
+          </div>
+        </div>
+
+        <div class="stage st-result" data-stage="result">
+          <div class="stamp" id="stamp">ÇÖZÜLDÜ</div>
+          <div class="stars" id="stars" aria-label=""></div>
+          <p class="res-stats" id="res-stats"></p>
+          <p class="res-text" id="res-text"></p>
+          <div class="phone-call" id="phone-call"><small data-en="INCOMING CALL · UNKNOWN NUMBER">GELEN ARAMA · BİLİNMEYEN NUMARA</small><p id="teaser"></p></div>
+          <div class="res-cta">
+            <p id="res-cta-t" data-en="59 cases left. Continue on your phone.">Geriye 59 dosya kaldı. Telefonunda devam et.</p>
+            <div class="stores">
+              <a class="store" href="https://apps.apple.com/app/id6837851550" rel="noopener"><svg aria-hidden="true"><use href="#apple"/></svg><span><small data-en="Download on the">App Store'dan</small><b data-en="App Store">İndir</b></span></a>
+              <a class="store" href="https://play.google.com/store/apps/details?id=com.cyberwebstudio.sogukdelil" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg><span><small data-en="Get it on">Hemen al</small><b>Google Play</b></span></a>
+            </div>
+            <button class="btn ghost sm again" type="button" id="again" data-en="Play again">Tekrar oyna</button>
+          </div>
+        </div>
+
+        <div class="case-flash" id="case-flash"><span id="case-whisper"></span></div>
+        <div class="toast" id="toast" role="status"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NASIL OYNANIR -->
+<section class="sec" id="nasil" aria-labelledby="how-title" style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker" data-en="03 · One case, five moves">03 · Bir dosya, beş hamle</p>
+      <h2 id="how-title"><span data-en="Logic wins.">Şans değil,</span> <em data-en="Not luck.">delil kazandırır.</em></h2>
+    </div>
+    <div class="how">
+      <div class="how-steps" id="how-steps">
+        <article class="how-step" data-shot="tx"><p class="n">I</p><h3 data-en="The killer's broadcast">Katil yayını</h3><p data-en="Before some cases, the Unknown Transmitter cuts in. The screen distorts, the phone rings and the killer talks straight to you. Every broadcast hides a clue.">Bazı dosyalardan önce Bilinmeyen Verici devreye girer. Ekran bozulur, telefon çalar, katil doğrudan sana konuşur. Her yayında bir ipucu saklı.</p></article>
+        <article class="how-step" data-shot="brief"><p class="n">II</p><h3 data-en="Briefing">Brifing</h3><p data-en="Crime scene photo, typewritten report and a single question. Read carefully: every word may matter.">Olay yeri fotoğrafı, daktilo raporu ve tek bir soru. Dikkatli oku: her kelime önemli olabilir.</p></article>
+        <article class="how-step" data-shot="search"><p class="n">III</p><h3 data-en="Crime scene">Olay yeri</h3><p data-en="The photo is dark. Sweep your flashlight and tap the glints. Real evidence or a false lead? A wrong guess costs you seconds.">Fotoğraf karanlık. Feneri gezdir, parıltılara dokun. Gerçek delil mi, boş iz mi? Yanlış tahmin saniyelere mal olur.</p></article>
+        <article class="how-step" data-shot="board"><p class="n">IV</p><h3 data-en="The red thread">Kırmızı ip</h3><p data-en="Tie together the two pieces of evidence that answer the question. A wrong thread costs time and trust.">Soruyu birlikte yanıtlayan iki delili bağla. Yanlış ip süre ve güven götürür.</p></article>
+        <article class="how-step" data-shot="title"><p class="n">V</p><h3 data-en="Verdict and rank">Karar ve rütbe</h3><p data-en="Pick the right conclusion out of three. Fast and flawless means three stars. Stars build your rank, from Rookie to Legend.">Üç sonuçtan doğrusunu seç. Hızlı ve hatasız çözersen üç yıldız. Yıldızlar rütbeni belirler: Stajyerden Efsaneye.</p></article>
+      </div>
+      <div class="how-phone" aria-hidden="true">
+        <div class="phone"><div class="phone-screen" id="how-screen">
+          <img src="assets/img/shots/tr-tx.webp" data-shot="tx" alt="" class="on" width="540" height="1168">
+          <img src="assets/img/shots/tr-brief.webp" data-shot="brief" alt="" width="540" height="1168" loading="lazy">
+          <img src="assets/img/shots/tr-search.webp" data-shot="search" alt="" width="540" height="1168" loading="lazy">
+          <img src="assets/img/shots/tr-board.webp" data-shot="board" alt="" width="540" height="1168" loading="lazy">
+          <img src="assets/img/shots/tr-title.webp" data-shot="title" alt="" width="540" height="1168" loading="lazy">
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FRAGMAN -->
+<section class="sec film" id="fragman" aria-labelledby="film-title">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="kicker" style="justify-content:center" data-en="04 · Trailer">04 · Fragman</p>
+      <h2 id="film-title"><span data-en="The police are desperate.">Polis çaresiz.</span> <em data-en="Your turn.">Sıra sende.</em></h2>
+    </div>
+    <div class="film-grid reveal d1">
+      <div class="film-side l">
+        <figure class="polaroid" style="--r:-6deg"><img src="assets/img/loc/05.webp" alt="" width="415" height="410" loading="lazy"><span data-en="the cinema · 23.17">sinema · 23.17</span></figure>
+        <figure class="polaroid" style="--r:4deg"><img src="assets/img/loc/03.webp" alt="" width="415" height="409" loading="lazy"><span data-en="room 407?">oda 407?</span></figure>
+      </div>
+      <div class="phone">
+        <div class="phone-screen">
+          <video id="film" playsinline muted loop preload="none" poster="assets/video/fragman-poster.jpg" aria-label="Soğuk Delil fragmanı">
+            <source src="assets/video/fragman-tr.mp4" type="video/mp4">
+          </video>
+          <button class="snd-btn" type="button" id="film-snd"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#snd-off"/></svg><span data-en="Turn on sound">Sesi aç</span></button>
+        </div>
+      </div>
+      <div class="film-side">
+        <figure class="polaroid" style="--r:5deg"><img src="assets/img/loc/09.webp" alt="" width="415" height="409" loading="lazy"><span data-en="last ferry">son vapur</span></figure>
+        <figure class="polaroid" style="--r:-3deg"><img src="assets/img/loc/04.webp" alt="" width="415" height="410" loading="lazy"><span data-en="no fingerprints">parmak izi yok</span></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BÖLÜMLER -->
+<section class="sec" id="bolumler" aria-labelledby="ch-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker" data-en="05 · 2 seasons · 10 chapters · 60 cases">05 · 2 sezon · 10 bölüm · 60 dosya</p>
+      <h2 id="ch-title"><span data-en="Every chapter is">Her bölüm</span> <em data-en="harder than the last.">bir öncekinden zor.</em></h2>
+      <p class="lead" data-en="Less time, more false leads, a narrower flashlight, a darker scene. From chapter 8 on, you only get two chances.">Süre kısalır, boş izler çoğalır, fener daralır, sahne kararır. 8. bölümden sonra yalnızca iki hakkın var.</p>
+    </div>
+    <div class="seasons">
+      <div class="reveal">
+        <div class="season-h"><b>23.17</b><h3 data-en="Season 1 · Night Frequency">1. Sezon · Gece Frekansı</h3><span data-en="CASES 1–30">DOSYA 1–30</span></div>
+        <div class="chapters" id="ch-s1"></div>
+      </div>
+      <div class="reveal">
+        <div class="season-h s2"><b>03.33</b><h3 data-en="Season 2 · Channel Zero">2. Sezon · Sıfır Kanal</h3><span data-en="CASES 31–60">DOSYA 31–60</span></div>
+        <div class="chapters s2" id="ch-s2"></div>
+      </div>
+    </div>
+    <div class="diffchart reveal" id="diffchart">
+      <h4><span style="--c:var(--paper)" data-en="Time (seconds)">Süre (saniye)</span><span style="--c:var(--red)" data-en="Mistake penalty (seconds)">Hata cezası (saniye)</span></h4>
+      <svg id="chart" viewBox="0 0 1000 260" role="img" aria-label="Bölümlere göre süre ve ceza grafiği"></svg>
+    </div>
+  </div>
+</section>
+
+<!-- MEKÂNLAR -->
+<section class="hs" id="mekanlar" aria-labelledby="loc-title">
+  <div class="hs-pin">
+    <div class="hs-head">
+      <div>
+        <p class="kicker" data-en="06 · Crime scenes">06 · Olay yerleri</p>
+        <h2 id="loc-title"><span data-en="The whole city is">Bütün şehir</span> <em data-en="a crime scene.">olay yeri.</em></h2>
+      </div>
+      <div class="hs-count"><b id="hs-n">01</b> / 09</div>
+    </div>
+    <div class="hs-track" id="hs-track"></div>
+    <div class="hs-progress"><i id="hs-bar"></i></div>
+  </div>
+</section>
+
+<!-- RÜTBE / GÜNLÜK -->
+<section class="sec" id="rutbe" aria-labelledby="rank-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker" data-en="07 · 180 stars">07 · 180 yıldız</p>
+      <h2 id="rank-title"><span data-en="From rookie to">Stajyerden</span> <em data-en="legend.">efsaneye.</em></h2>
+    </div>
+    <div class="ranks-grid">
+      <div class="ladder reveal" id="ladder"></div>
+      <aside class="daily reveal d1">
+        <div class="sun" aria-hidden="true">☀</div>
+        <h3 data-en="Daily File">Günlük Dosya</h3>
+        <p data-en="A new case every day. Three lives, one chance. Keep your streak alive.">Her gün yeni bir vaka. Üç hak, tek şans. Serini bozma.</p>
+        <div class="streak" aria-hidden="true"><i class="on">P</i><i class="on">S</i><i class="on">Ç</i><i class="on">P</i><i>C</i><i>C</i><i>P</i></div>
+        <p class="renew"><span data-en="Next daily file in">Yeni günlük dosyaya</span> <b id="daily-cd">--:--:--</b></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- DİLLER -->
+<section class="sec" id="diller" aria-labelledby="lang-title" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="kicker" style="justify-content:center" data-en="08 · 12 languages">08 · 12 dil</p>
+      <h2 id="lang-title"><span data-en="The same fear,">Aynı korku,</span> <em data-en="in 12 languages.">12 dilde.</em></h2>
+      <p class="lead" data-en="Not word-for-word translation: every language written in its own natural voice. Arabic reads right to left.">Birebir çeviri değil: her dil kendi doğal anlatımıyla yazıldı. Arapçada bütün düzen sağdan sola döner.</p>
+    </div>
+    <div class="langs reveal" id="langs" role="tablist" aria-label="Diller"></div>
+    <div class="lang-out" id="lang-out" aria-live="polite"><small id="lo-name"></small><p id="lo-text"></p><b id="lo-game"></b></div>
+  </div>
+</section>
+
+<section class="band" aria-label="Sayılarla oyun">
+  <div class="wrap">
+    <div class="num-cell"><b data-count="60">0</b><span data-en="cases">dosya</span></div>
+    <div class="num-cell"><b data-count="2">0</b><span data-en="seasons">sezon</span></div>
+    <div class="num-cell"><b data-count="10">0</b><span data-en="chapters">bölüm</span></div>
+    <div class="num-cell"><b data-count="23">0</b><span data-en="killer broadcasts">katil yayını</span></div>
+    <div class="num-cell"><b data-count="12">0</b><span data-en="languages">dil</span></div>
+    <div class="num-cell"><b data-count="2">0</b><span data-en="endings">final</span></div>
+  </div>
+</section>
+
+<!-- İNDİR -->
+<section class="final" id="indir" aria-labelledby="dl-title">
+  <div class="final-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="kicker" style="justify-content:center"><span class="dot"></span><span data-en="Free · iPhone, iPad and Android">Ücretsiz · iPhone, iPad ve Android</span></p>
+    <h2 id="dl-title"><span data-en="Tonight at 23.17,">Bu gece 23.17'de</span><br><em data-en="turn on the radio.">radyoyu aç.</em></h2>
+    <p class="lead" data-en="60 cases are waiting. The killer is already on air. Plays offline: just you and the frequency.">60 dosya seni bekliyor. Katil çoktan yayında. İnternet gerekmez: sadece sen ve frekans.</p>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/id6837851550" rel="noopener" data-store="ios"><svg aria-hidden="true"><use href="#apple"/></svg><span><small data-en="Download on the">App Store'dan</small><b data-en="App Store">İndir</b></span></a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.cyberwebstudio.sogukdelil" rel="noopener" data-store="android"><svg aria-hidden="true"><use href="#play"/></svg><span><small data-en="Get it on">Hemen al</small><b>Google Play</b></span></a>
+    </div>
+    <div class="qrs">
+      <a class="qr" href="https://apps.apple.com/app/id6837851550" rel="noopener"><img src="assets/img/qr-appstore.svg" alt="App Store QR kodu" width="128" height="128" loading="lazy">APP STORE</a>
+      <a class="qr" href="https://play.google.com/store/apps/details?id=com.cyberwebstudio.sogukdelil" rel="noopener"><img src="assets/img/qr-play.svg" alt="Google Play QR kodu" width="128" height="128" loading="lazy">GOOGLE PLAY</a>
+    </div>
+    <p class="final-small" data-en="Rated 12+ · Contains ads · All persons, organisations and events are fictional.">12+ · Reklam içerir · Bütün kişiler, kurumlar ve olaylar kurgusaldır.</p>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="sup-title" style="padding-top:70px;padding-bottom:70px">
+  <div class="wrap">
+    <h2 class="sr" id="sup-title">Destek</h2>
+    <div class="support">
+      <a class="sup" href="destek/"><b data-en="Support &amp; FAQ">Destek ve SSS</b><span data-en="Progress, language, ads, stuck cases: the answers are here.">İlerleme, dil, reklam, takıldığın dosya: cevaplar burada.</span><em data-en="OPEN →">AÇ →</em></a>
+      <a class="sup" href="mailto:harunge53@gmail.com?subject=So%C4%9Fuk%20Delil"><b data-en="Write to us">Bize yaz</b><span>harunge53@gmail.com</span><em data-en="EMAIL →">E-POSTA →</em></a>
+      <a class="sup" href="privacy.html"><b data-en="Privacy">Gizlilik</b><span data-en="We collect no personal data. Your progress stays on your device.">Kişisel veri toplamıyoruz. İlerlemen cihazında kalır.</span><em data-en="READ →">OKU →</em></a>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 CyberWeb Studio · Soğuk Delil: Gece Frekansı</span>
+    <nav aria-label="Alt bağlantılar">
+      <a href="destek/" data-en="Support">Destek</a>
+      <a href="privacy.html" data-en="Privacy policy">Gizlilik politikası</a>
+      <a href="https://apps.apple.com/app/id6837851550" rel="noopener">App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.cyberwebstudio.sogukdelil" rel="noopener">Google Play</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
 </body>
 </html>
